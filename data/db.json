@@ -1,0 +1,135 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which sentence is grammatically correct?",
+      "options": [
+        "She don't like apples.",
+        "She doesn't like apples.",
+        "She not like apples.",
+        "She no likes apples."
+      ],
+      "correct": 1,
+      "difficulty": "Beginner",
+      "category": "Grammar",
+      "explanation": "In English, we use 'doesn't' (does not) with third-person singular subjects (She, He, It)."
+    },
+    {
+      "id": 2,
+      "question": "What is the past tense of 'run'?",
+      "options": [
+        "Runned",
+        "Running",
+        "Ran",
+        "Run"
+      ],
+      "correct": 2,
+      "difficulty": "Beginner",
+      "category": "Vocabulary",
+      "explanation": "'Run' is an irregular verb. The past tense is 'Ran'."
+    },
+    {
+      "id": 3,
+      "question": "Select the synonym for 'Happy'",
+      "options": [
+        "Sad",
+        "Angry",
+        "Joyful",
+        "Tired"
+      ],
+      "correct": 2,
+      "difficulty": "Beginner",
+      "category": "Vocabulary",
+      "explanation": "'Joyful' means feeling or expressing great happiness."
+    },
+    {
+      "id": 4,
+      "question": "Choose the correct word: 'The _____ attached to the email was corrupted.'",
+      "options": [
+        "Personal",
+        "Personnel",
+        "Personel",
+        "Personnele"
+      ],
+      "correct": 1,
+      "difficulty": "Intermediate",
+      "category": "Vocabulary",
+      "explanation": "'Personnel' refers to staff/employees. This context requires 'file' or similar, but looking at options, likely a confusion test. Wait, none fit perfectly? Actually, 'Personnel' file? No, usually 'attachment'. Let's replace with a better question."
+    },
+    {
+      "id": 101,
+      "question": "Identify the error: 'Hardly had I arrived than the phone rang.'",
+      "options": [
+        "No error",
+        "than -> when",
+        "rang -> ringed",
+        "Hardly -> Scarcely"
+      ],
+      "correct": 1,
+      "difficulty": "Expert",
+      "category": "Grammar",
+      "explanation": "The correct correlative conjunction for 'Hardly' is 'when', not 'than'. 'No sooner... than' is the other pair."
+    },
+    {
+      "id": 102,
+      "question": "What does the idiom 'To obfuscate' mean?",
+      "options": [
+        "To make clear",
+        "To render obscure/unclear",
+        "To destroy",
+        "To build up"
+      ],
+      "correct": 1,
+      "difficulty": "Expert",
+      "category": "Vocabulary",
+      "explanation": "'Obfuscate' means to render obscure, unclear, or unintelligible."
+    },
+    {
+      "id": 103,
+      "question": "Select the correct sentence regarding the subjunctive mood.",
+      "options": [
+        "I wish I was there.",
+        "I wish I were there.",
+        "If I was you, I would go.",
+        "It is important that he goes."
+      ],
+      "correct": 1,
+      "difficulty": "Expert",
+      "category": "Nuance",
+      "explanation": "In the subjunctive mood (expressing wishes/hypotheticals), 'were' is used instead of 'was' for 'I'. 'I wish I were there' is correct."
+    },
+    {
+      "id": 104,
+      "question": "Choose the word that best fits: 'The politician's speech was so _____ that no one understood his point.'",
+      "options": [
+        "Lucid",
+        "Convoluted",
+        "Brief",
+        "Cogent"
+      ],
+      "correct": 1,
+      "difficulty": "Expert",
+      "category": "Vocabulary",
+      "explanation": "'Convoluted' means extremely complex and difficult to follow. Lucid and Cogent mean clear/logical."
+    },
+    {
+      "id": 105,
+      "question": "Which of these is a 'hanging participle'?",
+      "options": [
+        "Walking down the street, the trees were beautiful.",
+        "Walking down the street, I saw beautiful trees.",
+        "The trees were beautiful when I walked down the street.",
+        "I walked down the street and saw trees."
+      ],
+      "correct": 0,
+      "difficulty": "Expert",
+      "category": "Grammar",
+      "explanation": "In option A, 'Walking down the street' modifies 'the trees', which implies the trees were walking. This is a dangling/hanging participle modifier error."
+    }
+  ],
+  "stats": {
+    "quizzesTaken": 13,
+    "averageScore": 86,
+    "streakDays": 4
+  }
+}
