@@ -6,7 +6,7 @@ export default function Navbar() {
     <nav className={`${styles.navbar} glass-panel`} style={{ borderRadius: 0, borderTop: 0, borderLeft: 0, borderRight: 0 }}>
       {/* Use the script font for the logo */}
       <div className={`${styles.logo} text-gradient`} style={{ fontFamily: 'var(--font-script)', fontSize: '2rem' }}>
-        Pooja&apos;s Linguist
+        Linguist AI
       </div>
       <div className={styles.navLinks}>
         <Link href="/" className={styles.navLink}>Home</Link>

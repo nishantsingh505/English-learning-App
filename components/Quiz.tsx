@@ -150,25 +150,19 @@ export default function Quiz({ difficulty, showExplanation = false, initialQuest
     }
 
     return (
-        <div style={{ background: 'white', borderRadius: '24px', padding: '2.5rem', boxShadow: '0 4px 20px rgba(0,0,0,0.05)', maxWidth: '900px', margin: '0 auto' }}>
+        <div className={styles.quizContainer}>
             {/* Exam Header */}
             <div style={{ marginBottom: '2rem', color: '#6b7280', fontSize: '1.rem', fontWeight: 500 }}>
                 Question {currentQuestion + 1} of {questions.length}
             </div>
 
             {/* Question Text */}
-            <h3 style={{
-                fontSize: '1.4rem',
-                color: '#1f2937',
-                marginBottom: '2rem',
-                lineHeight: '1.6',
-                fontWeight: 600
-            }}>
+            <h3 className={styles.question}>
                 {question.question}
             </h3>
 
             {/* Options List */}
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+            <div className={styles.options}>
                 {question.type === 'fill_blank' ? (
                     <div style={{ margin: '0.5rem 0' }}>
                         <input
@@ -223,16 +217,12 @@ export default function Quiz({ difficulty, showExplanation = false, initialQuest
                         return (
                             <div
                                 key={index}
+                                className={styles.option}
                                 onClick={() => handleOptionClick(index)}
                                 style={{
-                                    display: 'flex',
-                                    alignItems: 'center',
-                                    padding: '1.2rem',
-                                    borderRadius: '12px',
                                     border: `1px solid ${borderColor}`,
                                     background: bgColor,
                                     cursor: feedbackMode ? 'default' : 'pointer',
-                                    transition: 'all 0.2s ease',
                                     boxShadow: isSelected ? '0 4px 12px rgba(219,39,119,0.1)' : 'none'
                                 }}
                             >

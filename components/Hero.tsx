@@ -5,7 +5,7 @@ export default function Hero() {
     return (
         <section className={styles.hero}>
             <h1 className={styles.title}>
-                English for <span className="text-gradient">Pooja ✨</span>
+                English for <span className="text-gradient">You ✨</span>
             </h1>
             <p className={styles.subtitle}>
                 Hey Queen! 👑 Ready to sparkle in every conversation? Let&apos;s make your English as perfect as you are!

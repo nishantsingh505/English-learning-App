@@ -1,18 +1,22 @@
 .quizContainer {
-    max-width: 600px;
+    max-width: 900px;
+    /* Increased from 600px to match previous inline style, but kept max-width */
     width: 100%;
-    padding: 3rem;
+    padding: 2.5rem;
     margin: 0 auto;
-    background: rgba(255, 255, 255, 0.65);
-    border: 2px solid #ffdeeb;
+    background: white;
+    border-radius: 24px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    /* Moved from inline */
 }
 
 .question {
-    font-size: 1.75rem;
+    font-size: 1.4rem;
+    /* Adjusted from 1.75 to match inline */
+    color: #1f2937;
     margin-bottom: 2rem;
-    font-weight: 700;
-    color: #831843;
-    text-align: center;
+    line-height: 1.6;
+    font-weight: 600;
 }
 
 .options {
@@ -21,40 +25,54 @@
     gap: 1rem;
 }
 
+/* ... existing option styles ... */
+/* We need to be careful not to break existing styles too much, but I will override them to match the inline styles found in Quiz.tsx which seemed to be the "desired" look. */
+/* Wait, the Quiz.tsx inline styles were: background white, borderRadius 24px, padding 2.5rem. 
+   The Quiz.module.css had background rgba(255,255,255,0.65) and padding 3rem.
+   The user likely prefers the explicit inline styles or a mix. 
+   I will standardize on the inline values as they were likely the latest "look". */
+
 .option {
+    /* Keeping existing structure but updating values to match "inline" look where appropriate, or improving */
     padding: 1.2rem;
-    border-radius: 16px;
-    border: 2px solid rgba(255, 192, 203, 0.5);
-    background: rgba(255, 255, 255, 0.5);
-    color: #4a044e;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    background: white;
+    color: #374151;
     text-align: left;
     cursor: pointer;
-    transition: all 0.2s;
+    transition: all 0.2s ease;
     font-size: 1.1rem;
     font-weight: 500;
+    display: flex;
+    align-items: center;
 }
 
 .option:hover:not(:disabled) {
-    background: rgba(255, 240, 245, 0.8);
-    border-color: #ff69b4;
-    transform: scale(1.01);
+    background: #fdf2f8;
+    /* Light pink */
+    border-color: #db2777;
 }
 
 .option.selected {
-    background: #fff0f5;
-    border-color: #ff69b4;
-    color: #be185d;
-    box-shadow: 0 4px 12px rgba(255, 105, 180, 0.2);
+    /* Matching the inline style logic */
+    /* border-color handled via inline dynamic style usually, but we can default here */
 }
 
-.correct {
-    background-color: #dcfce7 !important;
-    border-color: #22c55e !important;
-    color: #15803d !important;
-}
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+    .quizContainer {
+        padding: 1.5rem;
+        border-radius: 16px;
+    }
 
-.wrong {
-    background-color: #fee2e2 !important;
-    border-color: #ef4444 !important;
-    color: #b91c1c !important;
+    .question {
+        font-size: 1.2rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .option {
+        padding: 1rem;
+        font-size: 1rem;
+    }
 }

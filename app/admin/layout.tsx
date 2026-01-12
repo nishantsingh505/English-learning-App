@@ -10,7 +10,7 @@ export default function AdminLayout({
         <div className={styles.container}>
             <aside className={styles.sidebar}>
                 <div className={styles.logo}>
-                    Pooja&apos;s Admin
+                    Admin Dashboard
                 </div>
                 <nav className={styles.nav}>
                     <Link href="/admin" className={styles.link}>📊 Dashboard</Link>

@@ -21,7 +21,7 @@ export default function ConnectPage() {
             <div className="glass-panel" style={{ maxWidth: '500px', width: '100%', padding: '2.5rem', display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
                 <div>
                     <label style={{ display: 'block', marginBottom: '0.5rem', fontWeight: 600, color: '#4a044e' }}>Your Name</label>
-                    <input type="text" placeholder="Pooja" style={{ width: '100%', padding: '1rem', borderRadius: '12px', border: '1px solid #fbcfe8', background: 'rgba(255,255,255,0.8)' }} />
+                    <input type="text" placeholder="Your Name" style={{ width: '100%', padding: '1rem', borderRadius: '12px', border: '1px solid #fbcfe8', background: 'rgba(255,255,255,0.8)' }} />
                 </div>
 
                 <div>
